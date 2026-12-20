@@ -257,5 +257,9 @@ theorem example_result :
 #print axioms F_correct
 #print axioms F_comm
 #print axioms syntax_and_value
+#print axioms s_eq_iff
+#print axioms s_swap_eq_iff
+#print axioms s_exists_counterexample
+#print axioms c_s_comm
 
 end SymbolicMultiplication
