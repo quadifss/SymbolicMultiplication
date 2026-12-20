@@ -1,0 +1,2 @@
+# SymbolicMultiplication
+数式の構文と数学的対象の区別のLeanによる形式化
