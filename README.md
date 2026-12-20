@@ -376,3 +376,19 @@ Leanは、数学的な定義や定理を形式的に記述し、その証明が�
 今回示そうとしたのは、あくまで、数式の構文上の区別と自然数上の乗法の交換法則との数学的な両立可能性です。
 
 数学的な定式化や用語の使用、証明内容の解釈などについて、不適切な点がありましたら、ご指摘いただけると幸いです。
+
+
+
+## License
+
+- Documents: CC BY-NC 4.0
+- Source code: PolyForm Noncommercial License 1.0.0
+
+Non-commercial use is permitted under the terms
+of the respective licenses.
+
+For commercial use, please contact the copyright
+holder to obtain prior permission.
+
+非商用利用は、各ライセンスの条件に従い自由に行えます。
+商用利用については、事前に著作権者にご相談ください。
