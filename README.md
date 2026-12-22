@@ -379,14 +379,44 @@ Leanは、数学的な定義や定理を形式的に記述し、その証明が�
 
 
 
+
 ## License
 
-- Documents: CC BY-NC 4.0
-- Source code: PolyForm Noncommercial License 1.0.0
+Copyright © 2026 quad ifs
 
-Non-commercial use is permitted under the terms
-of the respective licenses.
+- Documents: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+- Source code: [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/)
 
+Non-commercial use is permitted under the terms of the respective licenses.
+
+For commercial use requiring permission, please contact the copyright holder in advance.
+
+非商用利用は、各ライセンスの条件に従い自由に行えます。
+著作権者の許諾を必要とする商用利用については、事前にご相談ください。
+
+### Attribution / クレジット表記
+
+#### Documents / 文書
+
+Author: quad ifs
+
+Please provide appropriate attribution in accordance with CC BY-NC 4.0.
+
+When sharing unmodified documents or portions thereof, including figures, on social media such as X, a link to the original document or repository containing the required attribution and license information is sufficient for attribution.
+
+If modifications have been made, please also indicate that the material has been modified.
+
+CC BY-NC 4.0に従い、適切なクレジット表記を行ってください。
+
+X等のSNS上で、文書またはその一部（図を含む）を改変せずに共有する場合は、必要な著作者情報およびライセンス情報が記載された元の文書またはリポジトリへのリンクをもって、クレジット表記とすることができます。
+
+改変を行った場合は、その旨も明記してください。
+
+#### Source code / ソースコード
+
+Please comply with the notice requirements of the PolyForm Noncommercial License 1.0.0.
+
+ソースコードについては、PolyForm Noncommercial License 1.0.0が定める通知義務に従ってください。
 For commercial use, please contact the copyright
 holder to obtain prior permission.
 
